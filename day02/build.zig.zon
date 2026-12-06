@@ -1,7 +1,7 @@
 .{
-    .name = ._1,
+    .name = .day02,
     .version = "0.0.0",
-    .fingerprint = 0x2d24535e75aae495,
+    .fingerprint = 0x65bb825a9f382deb,
     .minimum_zig_version = "0.17.1",
     .dependencies = .{},
     .paths = .{
